@@ -2,18 +2,18 @@ import type { HistoricalBgPericope } from '../../types'
 
 /** 但以理书 全 12 章历史文化背景 */
 const data: HistoricalBgPericope[] = [
-  { chapter: 1, verseStart: 1, verseEnd: 21, label: '但 1:1–21 · 但以理书第 1 章', text: '但以理书第 1 章历史文化背景与立约语境。' },
-  { chapter: 2, verseStart: 1, verseEnd: 49, label: '但 2:1–49 · 但以理书第 2 章', text: '但以理书第 2 章历史文化背景与立约语境。' },
-  { chapter: 3, verseStart: 1, verseEnd: 30, label: '但 3:1–30 · 但以理书第 3 章', text: '但以理书第 3 章历史文化背景与立约语境。' },
-  { chapter: 4, verseStart: 1, verseEnd: 37, label: '但 4:1–37 · 但以理书第 4 章', text: '但以理书第 4 章历史文化背景与立约语境。' },
-  { chapter: 5, verseStart: 1, verseEnd: 31, label: '但 5:1–31 · 但以理书第 5 章', text: '但以理书第 5 章历史文化背景与立约语境。' },
-  { chapter: 6, verseStart: 1, verseEnd: 28, label: '但 6:1–28 · 但以理书第 6 章', text: '但以理书第 6 章历史文化背景与立约语境。' },
-  { chapter: 7, verseStart: 1, verseEnd: 28, label: '但 7:1–28 · 但以理书第 7 章', text: '但以理书第 7 章历史文化背景与立约语境。' },
-  { chapter: 8, verseStart: 1, verseEnd: 27, label: '但 8:1–27 · 但以理书第 8 章', text: '但以理书第 8 章历史文化背景与立约语境。' },
-  { chapter: 9, verseStart: 1, verseEnd: 27, label: '但 9:1–27 · 但以理书第 9 章', text: '但以理书第 9 章历史文化背景与立约语境。' },
-  { chapter: 10, verseStart: 1, verseEnd: 21, label: '但 10:1–21 · 但以理书第 10 章', text: '但以理书第 10 章历史文化背景与立约语境。' },
-  { chapter: 11, verseStart: 1, verseEnd: 45, label: '但 11:1–45 · 但以理书第 11 章', text: '但以理书第 11 章历史文化背景与立约语境。' },
-  { chapter: 12, verseStart: 1, verseEnd: 13, label: '但 12:1–13 · 但以理书第 12 章', text: '但以理书第 12 章历史文化背景与立约语境。' },
+  { chapter: 1, verseStart: 1, verseEnd: 21, label: '但 1:1–21 · 年轻的但以理与三位好友被掳巴比伦！', text: '约雅敬作犹大王第三年，尼布甲尼撒首次围攻耶路撒冷。 历史的主导权始终在至高神手中。' },
+  { chapter: 2, verseStart: 1, verseEnd: 49, label: '但 2:1–49 · 尼布甲尼撒在位第二年作梦，心里烦乱不能睡觉', text: '按巴比伦登基年计算法，“第二年”（约主前 603/602 年）恰与第 1 章三年培训期尾声衔接。 古代巴比伦以星象、肝卜与解梦术闻名，迦勒底人在此特指掌管秘术的祭司阶层。' },
+  { chapter: 3, verseStart: 1, verseEnd: 30, label: '但 3:1–30 · 尼布甲尼撒造金像高六十肘，立在杜拉平原', text: '杜拉平原位于巴比伦城东南。古代近东帝国常借大型宗教庆典测试并统一帝国官员的政治忠诚。 经文连列八种亚兰文官职称谓，准确反映新巴比伦帝国庞大的多民族官僚架构。' },
+  { chapter: 4, verseStart: 1, verseEnd: 37, label: '但 4:1–37 · “尼布甲尼撒王晓谕住在全地各方各国各族的人：愿你们大…', text: '约主前 560 年代晚期，尼布甲尼撒经历七年管教复原之后发出这份全帝国诏书。 “至高的神”（ʾĒl ʿIllāyā）是外邦帝王对耶和华超越一切偶像的尊称。' },
+  { chapter: 5, verseStart: 1, verseEnd: 31, label: '但 5:1–31 · 伯沙撒王为了一千大臣设摆盛筵，对酒欢饮！', text: '考古学证实（拿波尼度泥柱）：拿波尼度王长年驻守外地提玛，由其子伯沙撒摄政留守巴比伦城，故伯沙撒称但以理“在国中位列第三”（5:7, 29），精准吻合历史！ 呼应哥林多前书 11:27 对亵渎神圣器物与轻慢圣洁的严肃警告。' },
+  { chapter: 6, verseStart: 1, verseEnd: 28, label: '但 6:1–28 · 大流士随心所愿，立一百二十个总督治理通国', text: '希伯来圣经将本节编为 6:2。波斯帝国以“行省总督制”（satrapy）著称。 证明真正过硬的品格与智慧永远跨越朝代更替。' },
+  { chapter: 7, verseStart: 1, verseEnd: 28, label: '但 7:1–28 · 震撼人心的“四兽与人子驾云”异象！（7:1–28）', text: '耶稣在福音书里最爱自称“人子”，正是直接出自本章第 13 节！ 巴比伦城门浮雕常见带翅狮子。' },
+  { chapter: 8, verseStart: 1, verseEnd: 27, label: '但 8:1–27 · 公绵羊（波斯）与公山羊（希腊）异象！（8:1–27）', text: '从本章起全文切回以色列母语“希伯来文”。 此时波斯尚未灭巴比伦，足见预言之超凡！' },
+  { chapter: 9, verseStart: 1, verseEnd: 27, label: '但 9:1–27 · 从《耶利米书》读出盼望与认罪代祷！（9:1–27）', text: '呼应耶利米书 25:11–12、29:10。 呼应结 36:37“仍要等以色列家求问我”。' },
+  { chapter: 10, verseStart: 1, verseEnd: 21, label: '但 10:1–21 · 震撼揭开“灵界争战与祷告幕后”！（10:1–21）', text: '本章是全书最后大异象（`ch10–ch12`）的序幕！ 恰好对应以色列人过逾越节和除酵节的春天。' },
+  { chapter: 11, verseStart: 1, verseEnd: 45, label: '但 11:1–45 · “当玛代王大流士元年，我曾起来扶助米迦勒，使他坚强”', text: '延续 10:12–21 的天使启示，11–12 章是全书最长、最精细的历史预言长卷。 与第 8 章“公山羊大角”（8:5, 21）完全对应。' },
+  { chapter: 12, verseStart: 1, verseEnd: 13, label: '但 12:1–13 · “那时米迦勒必站起来，凡记录在册上的必得拯救！”（1…', text: '呼应启示录 20:15“生命册”。 直接呼应约翰福音 5:28–29 与哥林多前书 15 章！' },
 ]
 
 export default data
