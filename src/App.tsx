@@ -136,15 +136,15 @@ export function App() {
   const bookMeta = getBookMeta(location.bookCode)
   const currentBookIdx = ALL_BOOKS.findIndex((b) => b.bookCode === bookMeta.bookCode)
 
-    const chapterData = useMemo(() => {
+      const chapterData = useMemo(() => {
     if (!loadedBook) return undefined
     const loadedCode = loadedBook.meta?.bookCode ?? (loadedBook as unknown as { bookCode?: string }).bookCode
     if (!loadedCode || !bookMeta?.bookCode || loadedCode !== bookMeta.bookCode) return undefined
+    return (
       loadedBook.chapters.find((c) => c.chapter === location.chapter) ??
       loadedBook.chapters[0]
     )
   }, [loadedBook, bookMeta.bookCode, location.chapter])
-
   const savedCount = useMemo(
     () =>
       Object.values(savedStates).filter(
